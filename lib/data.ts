@@ -124,17 +124,30 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    title: "Commodity Price Intelligence Dashboard",
+  title: "AI Resume Screening & Job Matching",
+  tagline:
+    "An AI-powered system that screens resumes and matches candidates to relevant job descriptions using GenAI.",
+  tags: ["Python", "GenAI", "LLM", "NLP", "FastAPI", "Streamlit"],
+  problem:
+    "Recruiters often spend significant time manually reviewing resumes and comparing candidate profiles against large numbers of job descriptions.",
+  approach:
+    "Built a GenAI-powered pipeline that extracts structured information from resumes, evaluates resume integrity, analyzes candidate profiles, and uses an LLM-based scoring workflow to match candidates with relevant job descriptions.",
+  result:
+    "Automated resume screening and job matching into a structured workflow, reducing manual evaluation effort and providing consistent candidate-job matching insights.",
+  github: "https://github.com/HemaRamachandran28/TalentLens",
+  },
+  {
+    title: "AFISL-IDS",
     tagline:
-      "Automated ETL and Power BI dashboards that surface commodity price anomalies for strategic decisions.",
-    tags: ["Python", "Pandas", "SQL", "Power BI", "ETL"],
+      "A cross-layer adaptive fuzzy-supervised learning framework for secure healthcare data transmission.",
+    tags: ["Fuzzy Logic", "Machine Learning", "Network Security", "Healthcare"],
     problem:
-      "Market teams tracked commodity prices manually across scattered spreadsheets, making it slow to spot anomalies or trends.",
+      "Healthcare data transmission networks need intrusion detection that adapts to shifting traffic patterns without flooding operators with false alerts.",
     approach:
-      "Built a Python and Pandas ETL pipeline to clean and consolidate multi-source price data, modeled it in SQL, then designed interactive Power BI dashboards for variance and trend analysis.",
+      "Combined fuzzy inference with supervised learning across network layers to classify traffic and flag intrusions with context-aware thresholds.",
     result:
-      "Cut manual reporting effort and gave stakeholders a live view of volatile commodities and regional price divergence.",
-    github: "https://github.com/HemaRamachandran28/Food-Price-Analysis-Dashboard",
+      "Framework accepted for poster presentation at IEEE CHANDICON 2026, demonstrating improved detection reliability for secure healthcare communication.",
+    github: "https://github.com/AFISL-IDS/MLFDN",
   },
   {
     title: "Private RAG Chatbot",
@@ -150,31 +163,19 @@ export const projects: Project[] = [
     github: "https://github.com/HemaRamachandran28/Private-RAG-Chatbot-Full-Stack-Document-Assistant",
   },
   {
-  title: "AI Resume Screening & Job Matching",
-  tagline:
-    "An AI-powered system that screens resumes and matches candidates to relevant job descriptions using GenAI.",
-  tags: ["Python", "GenAI", "LLM", "NLP", "FastAPI", "Streamlit"],
-  problem:
-    "Recruiters often spend significant time manually reviewing resumes and comparing candidate profiles against large numbers of job descriptions.",
-  approach:
-    "Built a GenAI-powered pipeline that extracts structured information from resumes, evaluates resume integrity, analyzes candidate profiles, and uses an LLM-based scoring workflow to match candidates with relevant job descriptions.",
-  result:
-    "Automated resume screening and job matching into a structured workflow, reducing manual evaluation effort and providing consistent candidate-job matching insights.",
-  github: "#",
-  },
-  {
-    title: "AFISL-IDS",
+    title: "Commodity Price Intelligence Dashboard",
     tagline:
-      "A cross-layer adaptive fuzzy-supervised learning framework for secure healthcare data transmission.",
-    tags: ["Fuzzy Logic", "Machine Learning", "Network Security", "Healthcare"],
+      "Automated ETL and Power BI dashboards that surface commodity price anomalies for strategic decisions.",
+    tags: ["Python", "Pandas", "SQL", "Power BI", "ETL"],
     problem:
-      "Healthcare data transmission networks need intrusion detection that adapts to shifting traffic patterns without flooding operators with false alerts.",
+      "Market teams tracked commodity prices manually across scattered spreadsheets, making it slow to spot anomalies or trends.",
     approach:
-      "Combined fuzzy inference with supervised learning across network layers to classify traffic and flag intrusions with context-aware thresholds.",
+      "Built a Python and Pandas ETL pipeline to clean and consolidate multi-source price data, modeled it in SQL, then designed interactive Power BI dashboards for variance and trend analysis.",
     result:
-      "Framework accepted for poster presentation at IEEE CHANDICON 2026, demonstrating improved detection reliability for secure healthcare communication.",
-    github: "#",
+      "Cut manual reporting effort and gave stakeholders a live view of volatile commodities and regional price divergence.",
+    github: "https://github.com/HemaRamachandran28/Food-Price-Analysis-Dashboard",
   },
+  
 ];
 
 export const caseStudyFlow = [
