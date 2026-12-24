@@ -82,7 +82,7 @@ export function Hero() {
             transition={{ duration: 0.65, delay: 0.24 }}
             className="mt-5 max-w-xl text-base leading-relaxed text-text-secondary"
           >
-            Pre-final year AI &amp; Data Science student with hands-on
+            Final-year year AI &amp; Data Science student with hands-on
             experience in Python, SQL, Power BI, Machine Learning, RAG
             pipelines, and full-stack AI applications.
           </motion.p>
