@@ -225,20 +225,19 @@ export const research = {
     "A Cross-Layer Adaptive Fuzzy-Supervised Learning Based Framework for Secure Healthcare Data Transmission",
   shortName: "AFISL-IDS",
   venue: "IEEE CHANDICON 2026",
-  format: "Poster Presentation · Online Presentation",
+  format: "Published & Indexed Research",
   focus:
     "Focused on secure, adaptive communication for healthcare data networks, combining fuzzy inference with supervised learning to detect intrusions across network layers.",
 };
 
 export const experience = [
   {
-    title:
-    "A Cross-Layer Adaptive Fuzzy-Supervised Learning Based Framework for Secure Healthcare Data Transmission",
-  shortName: "AFISL-IDS",
-  venue: "IEEE CHANDICON 2026",
-  format: "Published & Indexed Research",
-  focus:
-    "Focused on secure, adaptive communication for healthcare data networks, combining fuzzy inference with supervised learning to detect intrusions across network layers.",
+    company: "Kaashiv Infotech",
+    role: "Data Analytics Intern",
+    location: "Chennai",
+    period: "Aug 2024 – Sep 2024",
+    description:
+      "Worked hands-on with Python for data analysis, cleaning, and reporting — translating raw datasets into structured summaries for internal review.",
   },
 ];
 
